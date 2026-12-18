@@ -1,6 +1,23 @@
 # Rubricas de avaliação
 
-Cada critério cita o padrão do playbook (`P1`–`P7`) que o sustenta. Pontuação por critério: **0** (falha), **1** (parcial), **2** (atende). Nunca invente critérios sem âncora no playbook — se uma análise for extrapolação (não está literalmente no texto), marque com ⚠️ *extrapolação ancorada* e diga em qual padrão ela se apoia.
+Cada critério cita o padrão do playbook (`P1`–`P7`) que o sustenta. Pontuação por critério: **0** (falha), **1** (parcial), **2** (atende). Nunca invente critérios sem âncora no playbook ou em um case nomeado de `cases.md` — se uma análise for extrapolação, marque com ⚠️ *extrapolação ancorada* e diga em qual padrão/case ela se apoia.
+
+**No output, escreva os critérios em lista (não em tabela) e explique a âncora na primeira menção** — ex.: "P1 (o vídeo não pode existir sem o produto)".
+
+## Tabela de equivalência — aplicando a rubrica a webapp/SaaS
+
+O playbook foi escrito sobre apps mobile; os padrões transferem para web/SaaS (cases Notion, Gamma, PhotoAI). Ao avaliar um produto web, traduza os termos e avalie normalmente — **não recuse nem rebaixe notas só por ser web**:
+
+| Termo mobile | Equivalente web/SaaS |
+|---|---|
+| Download | Signup / visita à landing |
+| Busca na App Store pelo nome | Busca no Google pelo nome (mesmo mecanismo de P6: 90% procuram por conta própria) |
+| Screen recording do app | Screen recording do browser/produto (Gamma faz exatamente isso) |
+| App de consumo | Produto com usuário final identificável (prosumer conta; enterprise puro não) |
+| Feature showy | Momento input→output filmável em <30s |
+| Benchmark ThemePack (topo da régua) | Benchmark Gamma (topo da régua SaaS) |
+
+Onde a analogia for genuinamente fraca (ex.: SaaS enterprise com ciclo de vendas longo), sinalize em UMA frase no critério afetado e siga avaliando os demais.
 
 ## Módulo IDEA — validar uma ideia de app (antes de construir)
 
@@ -55,7 +72,7 @@ Cada critério cita o padrão do playbook (`P1`–`P7`) que o sustenta. Pontuaç
 
 ## Módulo FUNNEL — onboarding e pricing
 
-⚠️ **Aviso obrigatório no output**: o playbook é sobre distribuição orgânica; ele não prescreve onboarding nem pricing diretamente. Os critérios abaixo são extrapolações ancoradas — cada um declara sua âncora. A skill deve dizer isso ao usuário e não apresentar estes critérios com a mesma autoridade dos módulos anteriores.
+⚠️ **Aviso no output (UMA frase, não mais)**: diga que o playbook não prescreve onboarding/pricing diretamente e que este módulo é extrapolação ancorada nos padrões. Depois avalie normalmente — não repita o aviso a cada critério.
 
 | # | Critério | Âncora | Como avaliar |
 |---|---|---|---|
@@ -67,11 +84,6 @@ Cada critério cita o padrão do playbook (`P1`–`P7`) que o sustenta. Pontuaç
 
 **Veredito FUNNEL** (máx. 10): reporte a nota, mas o veredito principal é qualitativo: o funil preserva ou quebra a promessa do conteúdo?
 
-## Módulo FULL — scorecard geral
+## Módulos CASE e FULL
 
-Rode os 4 módulos aplicáveis e apresente:
-
-1. **Nota por pilar** (IDEA ou PRODUCT + GROWTH + FUNNEL) com os 2 critérios mais fracos de cada um.
-2. **Comparação com benchmark**: posicione o app entre ThemePack (flywheel perfeito: 2.1B views → 400K downloads/mês) e Manifest (flywheel quebrado: 24.2M views → 6K downloads/mês).
-3. **Plano de ação = Steps 1-7 do playbook**, marcando cada step como ✅ feito / 🔧 em correção / ❌ não iniciado, sempre na ordem — o playbook é sequencial (formato provado ANTES de escalar contas).
-4. **Uma única prioridade**: o primeiro step ❌/🔧 da sequência. Não entregue lista de 10 prioridades — isso contradiz P2 (foco em uma coisa até funcionar).
+Não têm rubrica própria: a estrutura de output dos dois está no SKILL.md (pirâmide veredito → mecanismos → material pronto → apêndice). Este arquivo alimenta apenas o **apêndice/scorecard**: no FULL, pontue os módulos aplicáveis acima (IDEA ou PRODUCT + GROWTH + FUNNEL) e reporte em lista compacta, junto com os Steps 1–7 (✅/🔧/❌) e a posição na régua ThemePack↔Manifest (Gamma↔Manifest para SaaS: ThemePack 2.1B views → 400K downloads/mês; Manifest 24.2M views → 6K downloads/mês).
